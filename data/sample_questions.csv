@@ -1,0 +1,61 @@
+subject,question,option_a,option_b,option_c,option_d,correct_option,explanation,difficulty
+Python Programming,What is the output of print(type([]))?,<class 'list'>,<class 'tuple'>,<class 'dict'>,<class 'array'>,A,[] creates an empty list.,Easy
+Python Programming,Which keyword defines a function in Python?,func,def,function,define,B,Functions are declared with def.,Easy
+Python Programming,What does len('hello') return?,4,5,6,Error,B,The string has five characters.,Easy
+Python Programming,Which of these is immutable?,list,dict,set,tuple,D,Tuples cannot be changed after creation.,Easy
+Python Programming,What is the result of 7 // 2?,3.5,3,4,2,B,// is floor division.,Easy
+Python Programming,Which method adds an element to the end of a list?,add(),insert(),append(),push(),C,list.append(x) adds x at the end.,Easy
+Python Programming,What does the 'self' parameter refer to in a method?,The class,The current instance,The parent class,The module,B,self is the object the method is called on.,Medium
+Python Programming,What is the output of bool('')?,True,False,None,Error,B,Empty strings are falsy.,Medium
+Python Programming,Which statement handles exceptions?,try/except,if/else,for/else,with/as,A,try/except catches exceptions.,Easy
+Python Programming,What does [x*2 for x in range(3)] produce?,"[0, 2, 4]","[2, 4, 6]","[0, 1, 2]","[1, 2, 3]",A,"range(3) is 0,1,2; each doubled.",Medium
+Python Programming,What is a Python generator?,A function that returns a list,A function that uses yield to produce values lazily,A class with __init__,A built-in data type for numbers,B,Generators yield values one at a time.,Hard
+Python Programming,What does the 'is' operator compare?,Values,Types,Object identity,Lengths,C,is checks whether two names refer to the same object.,Medium
+Database Management Systems,What does SQL stand for?,Structured Query Language,Simple Query Language,Sequential Query Logic,Standard Question Language,A,SQL = Structured Query Language.,Easy
+Database Management Systems,Which key uniquely identifies each row in a table?,Foreign key,Primary key,Candidate key,Composite key,B,The primary key is unique and not null.,Easy
+Database Management Systems,Which normal form removes partial dependencies?,1NF,2NF,3NF,BCNF,B,2NF removes partial dependency on a composite key.,Medium
+Database Management Systems,Which SQL clause filters groups after aggregation?,WHERE,ORDER BY,HAVING,GROUP BY,C,HAVING filters aggregated groups.,Medium
+Database Management Systems,What does the 'A' in ACID stand for?,Availability,Atomicity,Accuracy,Authorization,B,Atomicity: a transaction is all or nothing.,Easy
+Database Management Systems,Which join returns all rows from the left table?,INNER JOIN,RIGHT JOIN,LEFT JOIN,CROSS JOIN,C,LEFT JOIN keeps every left row.,Easy
+Database Management Systems,Which command removes a table and its structure?,DELETE,TRUNCATE,DROP,REMOVE,C,DROP removes the table definition and data.,Easy
+Database Management Systems,A foreign key ensures,Uniqueness,Referential integrity,Faster queries,Encryption,B,It must match a key in the referenced table.,Medium
+Database Management Systems,Which data structure do most database indexes use?,Linked list,Stack,B+ tree,Queue,C,B+ trees keep keys sorted for range scans.,Hard
+Database Management Systems,Which isolation level prevents dirty reads but allows non-repeatable reads?,Read Uncommitted,Read Committed,Repeatable Read,Serializable,B,Read Committed only reads committed data.,Hard
+Database Management Systems,What does COUNT(*) return?,Number of columns,Number of rows,Sum of values,Number of NULL values,B,COUNT(*) counts rows.,Easy
+Database Management Systems,An ER diagram represents,Network topology,Entities and relationships,Program flow,Memory layout,B,Entity-Relationship diagrams model data.,Easy
+Computer Networks,How many layers does the OSI model have?,5,6,7,4,C,The OSI model has seven layers.,Easy
+Computer Networks,Which protocol resolves IP addresses to MAC addresses?,DNS,ARP,DHCP,ICMP,B,ARP = Address Resolution Protocol.,Medium
+Computer Networks,Which port does HTTPS use by default?,80,21,443,25,C,HTTPS uses TCP port 443.,Easy
+Computer Networks,TCP is,Connectionless,Connection-oriented,A routing protocol,A physical-layer standard,B,TCP sets up a connection with a three-way handshake.,Easy
+Computer Networks,Which device works at the network layer?,Hub,Switch,Router,Repeater,C,Routers forward packets using IP addresses.,Easy
+Computer Networks,What does DHCP do?,Translates domain names,Assigns IP addresses automatically,Encrypts traffic,Routes packets,B,DHCP leases IP configuration to hosts.,Easy
+Computer Networks,How many bits are in an IPv4 address?,16,32,64,128,B,IPv4 addresses are 32 bits.,Easy
+Computer Networks,Which topology connects every device to a central hub?,Ring,Bus,Star,Mesh,C,In a star topology all nodes connect to a centre.,Easy
+Computer Networks,What is the subnet mask for a /24 network?,255.255.0.0,255.255.255.0,255.0.0.0,255.255.255.128,B,/24 means 24 network bits.,Medium
+Computer Networks,Which protocol is used to send email?,SMTP,FTP,SNMP,POP3,A,SMTP sends mail; POP3/IMAP retrieve it.,Medium
+Computer Networks,Which layer handles end-to-end delivery and flow control?,Network,Data link,Transport,Session,C,The transport layer (TCP/UDP) does this.,Medium
+Computer Networks,What does a VLAN do?,Encrypts a LAN,Logically segments a switched network,Extends Wi-Fi range,Assigns IP addresses,B,VLANs split one physical switch into broadcast domains.,Hard
+Operating Systems,Which scheduling algorithm can cause starvation?,Round Robin,FCFS,Shortest Job First,None of these,C,Long jobs may wait forever under SJF.,Medium
+Operating Systems,What is a deadlock?,A process using too much CPU,Processes waiting forever for each other's resources,A crashed kernel,A full disk,B,Each process holds a resource the other needs.,Easy
+Operating Systems,Which is NOT a necessary condition for deadlock?,Mutual exclusion,Hold and wait,Preemption,Circular wait,C,The condition is NO preemption.,Hard
+Operating Systems,What does virtual memory allow?,Running programs larger than physical RAM,Faster CPUs,More disk space,Network file access,A,Pages are swapped between RAM and disk.,Medium
+Operating Systems,A page fault occurs when,The CPU overheats,A referenced page is not in main memory,A file is deleted,A process ends,B,The OS must load the page from disk.,Medium
+Operating Systems,Which algorithm avoids deadlock by checking safe states?,Banker's algorithm,Dijkstra's shortest path,LRU,FIFO,A,The Banker's algorithm checks for a safe sequence.,Medium
+Operating Systems,A semaphore is used for,Memory allocation,Process synchronisation,File compression,Disk scheduling,B,Semaphores coordinate access to shared resources.,Easy
+Operating Systems,What is thrashing?,Excessive paging that stalls useful work,Fast context switching,Disk defragmentation,CPU overclocking,A,The system spends most time swapping pages.,Hard
+Operating Systems,Which page replacement algorithm is optimal but impractical?,FIFO,LRU,OPT (Belady's),Clock,C,OPT needs knowledge of future references.,Medium
+Operating Systems,The kernel runs in,User mode,Privileged (kernel) mode,Safe mode,Guest mode,B,The kernel has full hardware access.,Easy
+Operating Systems,What does a context switch save?,Only the program counter,The CPU state of the current process,The whole disk,The page table only,B,Registers and PC are saved in the PCB.,Medium
+Operating Systems,What is a process control block (PCB)?,A hardware interrupt,The data structure holding a process's state,A type of file,A scheduling queue,B,The OS keeps each process's details in its PCB.,Easy
+Data Structures,Which data structure follows LIFO?,Queue,Stack,Linked list,Tree,B,Last In First Out = stack.,Easy
+Data Structures,What is the time complexity of binary search?,O(n),O(log n),O(n log n),O(1),B,Each step halves the search space.,Easy
+Data Structures,Which traversal of a BST gives sorted order?,Preorder,Postorder,Inorder,Level order,C,Inorder visits left-root-right.,Medium
+Data Structures,What is the worst-case time of quicksort?,O(n log n),O(n),O(n^2),O(log n),C,Poor pivots give quadratic time.,Medium
+Data Structures,Which structure is used for BFS?,Stack,Queue,Heap,Hash table,B,BFS explores level by level with a queue.,Easy
+Data Structures,A heap is commonly used to implement,A priority queue,A stack,A hash map,A linked list,A,Heaps give fast access to the min or max.,Easy
+Data Structures,What is the average lookup time in a hash table?,O(1),O(log n),O(n),O(n^2),A,With a good hash function lookups are constant time.,Medium
+Data Structures,How many edges does a tree with n nodes have?,n,n+1,n-1,2n,C,A tree with n nodes has n-1 edges.,Medium
+Data Structures,Which sorting algorithm is stable?,Quick sort,Heap sort,Merge sort,Selection sort,C,Merge sort keeps equal keys in order.,Hard
+Data Structures,Which algorithm finds shortest paths with non-negative weights?,Prim's,Kruskal's,Dijkstra's,DFS,C,Dijkstra's algorithm handles non-negative edge weights.,Medium
+Data Structures,What is the height of a balanced binary tree with n nodes?,O(n),O(log n),O(1),O(n^2),B,Balanced trees keep height logarithmic.,Medium
+Data Structures,Inserting at the head of a singly linked list takes,O(1),O(n),O(log n),O(n^2),A,Just update the head pointer.,Easy

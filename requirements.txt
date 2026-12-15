@@ -1,0 +1,6 @@
+streamlit>=1.40
+mysql-connector-python>=9.0
+bcrypt>=4.1
+fpdf2>=2.7
+pandas>=2.1
+pytest>=8.0
